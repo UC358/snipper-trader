@@ -1,0 +1,242 @@
+body {
+    margin: 0;
+    background: #0f172a;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+}
+
+/* TOP BAR */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+}
+
+.deposit {
+    background: #22c55e;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    height: calc(100vh - 55px);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 200px;
+    background: #020617;
+    padding: 15px;
+}
+
+.sidebar button {
+    width: 100%;
+    margin-bottom: 10px;
+    background: #1e293b;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 15px;
+}
+
+/* CHART */
+.chart {
+    background: #020617;
+    height: 300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+/* TRADE PANEL */
+.trade-panel {
+    background: #020617;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.price {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.sell {
+    color: #ef4444;
+}
+
+.buy {
+    color: #22c55e;
+}
+
+.sell-btn {
+    background: #ef4444;
+    border: none;
+    padding: 10px;
+    width: 48%;
+}
+
+.buy-btn {
+    background: #22c55e;
+    border: none;
+    padding: 10px;
+    width: 48%;
+}
+
+/* POSITIONS */
+.positions {
+    background: #020617;
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.profit {
+    color: #22c55e;
+}
+
+.close {
+    background: #ef4444;
+    border: none;
+    padding: 5px 10px;
+}
+body {
+    margin: 0;
+    background: #0f172a;
+    color: #e5e7eb;
+    font-family: Arial, sans-serif;
+}
+
+/* TOP BAR */
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 20px;
+    background: #020617;
+    border-bottom: 1px solid #1e293b;
+}
+
+.deposit {
+    background: #22c55e;
+    border: none;
+    padding: 6px 12px;
+    cursor: pointer;
+}
+
+/* LAYOUT */
+.container {
+    display: flex;
+    height: calc(100vh - 55px);
+}
+
+/* SIDEBAR */
+.sidebar {
+    width: 200px;
+    background: #020617;
+    padding: 15px;
+}
+
+.sidebar button {
+    width: 100%;
+    margin-bottom: 10px;
+    background: #1e293b;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+}
+
+/* MAIN */
+.main {
+    flex: 1;
+    padding: 15px;
+}
+
+/* CHART */
+.chart {
+    background: #020617;
+    height: 450px;   /* 🔥 YAHAN HEIGHT BADHAO */
+    width: 100%;
+    margin-bottom: 15px;
+    border: 1px solid #1e293b;
+}
+/* TRADE PANEL */
+.trade-panel {
+    background: #020617;
+    padding: 15px;
+    margin-bottom: 15px;
+}
+
+.price {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.sell {
+    color: #ef4444;
+}
+
+.buy {
+    color: #22c55e;
+}
+
+.sell-btn {
+    background: #ef4444;
+    border: none;
+    padding: 10px;
+    width: 48%;
+}
+
+.buy-btn {
+    background: #22c55e;
+    border: none;
+    padding: 10px;
+    width: 48%;
+}
+
+/* POSITIONS */
+.positions {
+    background: #020617;
+    padding: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 8px;
+    border-bottom: 1px solid #1e293b;
+}
+
+.profit {
+    color: #22c55e;
+}
+
+.close {
+    background: #ef4444;
+    border: none;
+    padding: 5px 10px;
+}

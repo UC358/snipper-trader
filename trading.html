@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Snipper Trader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="https://s3.tradingview.com/tv.js"></script>
+
+<script>
+    let chart;
+
+    function loadChart(symbol) {
+        if (chart) {
+            chart.remove();
+        }
+
+        chart = new TradingView.widget({
+            width: "100%",
+            height: 300,
+            symbol: symbol,
+            interval: "1",
+            timezone: "Etc/UTC",
+            theme: "dark",
+            style: "1", // candles
+            locale: "en",
+            toolbar_bg: "#020617",
+            enable_publishing: false,
+            hide_top_toolbar: false,
+            hide_legend: false,
+            container_id: "tradingview_chart"
+        });
+    }
+    loadChart("OANDA:XAUUSD");
+</script>
+
+<body>
+    <script src="https://s3.tradingview.com/tv.js"></script>
+
+<script>
+function loadChart(symbol) {
+    document.getElementById("tradingview_chart").innerHTML = "";
+
+    new TradingView.widget({
+        autosize: true,
+        symbol: symbol,
+        interval: "1",
+        timezone: "Etc/UTC",
+        theme: "dark",
+        style: "1",
+        locale: "en",
+        toolbar_bg: "#020617",
+        enable_publishing: false,
+        allow_symbol_change: false,
+        container_id: "tradingview_chart"
+    });
+}
+
+// DEFAULT LOAD
+window.onload = function () {
+    loadChart("OANDA:XAUUSD");
+};
+</script>
+
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <h2>The Snipper Trader</h2>
+    <div class="account">
+        <span>Equity: $86.06</span>
+        <span>Free Margin: $83.87</span>
+        <button class="deposit">Deposit</button>
+    </div>
+</div>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+    <h3>Market</h3>
+
+    <button onclick="loadChart('OANDA:XAUUSD')">
+        XAUUSD (Gold)
+    </button>
+
+    <button onclick="loadChart('BINANCE:BTCUSDT')">
+        BTCUSD
+    </button>
+
+    <button onclick="loadChart('OANDA:EURUSD')">
+        EURUSD
+    </button>
+</div>
+
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- CHART -->
+        <div class="chart">
+    <div id="tradingview_chart" style="height:100%; width:100%;"></div>
+</div>
+
+        <!-- TRADE PANEL -->
+        <div class="trade-panel">
+            <div class="price">
+                <span class="sell">SELL<br>4468.47</span>
+                <span class="buy">BUY<br>4468.63</span>
+            </div>
+
+            <input type="number" value="0.10" step="0.01">
+
+            <div class="buttons">
+                <button class="sell-btn">SELL</button>
+                <button class="buy-btn">BUY</button>
+            </div>
+        </div>
+
+        <!-- OPEN POSITIONS -->
+        <div class="positions">
+            <h3>Open Positions</h3>
+            <table>
+                <tr>
+                    <th>Symbol</th>
+                    <th>Type</th>
+                    <th>Lot</th>
+                    <th>Entry</th>
+                    <th>P/L</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td>XAUUSD</td>
+                    <td>BUY</td>
+                    <td>0.10</td>
+                    <td>4468.50</td>
+                    <td class="profit">+0.00</td>
+                    <td><button class="close">Close</button></td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Snipper Trader</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+    <h2>The Snipper Trader</h2>
+    <div class="account">
+        <span>Equity: $86.06</span>
+        <span>Free Margin: $83.87</span>
+        <button class="deposit">Deposit</button>
+    </div>
+</div>
+
+<div class="container">
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+       <button onclick="loadChart('OANDA:XAUUSD')">XAUUSD (Gold)</button>
+<button onclick="loadChart('BINANCE:BTCUSDT')">BTCUSD</button>
+<button onclick="loadChart('OANDA:EURUSD')">EURUSD</button>
+
+    </div>
+
+    <!-- MAIN -->
+    <div class="main">
+
+        <!-- CHART -->
+         <div class="chart">
+            <div class="tradingview-widget-container">
+                <div id="tradingview_chart"></div>
+    </div>
+</div>
+<!-- TRADE PANEL -->
+        <div class="trade-panel">
+            <div class="price">
+                <span class="sell">SELL<br>4468.47</span>
+                <span class="buy">BUY<br>4468.63</span>
+            </div>
+
+            <input type="number" value="0.10" step="0.01">
+
+            <div class="buttons">
+                <button class="sell-btn">SELL</button>
+                <button class="buy-btn">BUY</button>
+            </div>
+        </div>
+
+        <!-- OPEN POSITIONS -->
+        <div class="positions">
+            <h3>Open Positions</h3>
+            <table>
+                <tr>
+                    <th>Symbol</th>
+                    <th>Type</th>
+                    <th>Lot</th>
+                    <th>Entry</th>
+                    <th>P/L</th>
+                    <th>Action</th>
+                </tr>
+                <tr>
+                    <td>XAUUSD</td>
+                    <td>BUY</td>
+                    <td>0.10</td>
+                    <td>4468.50</td>
+                    <td class="profit">+0.00</td>
+                    <td><button class="close">Close</button></td>
+                </tr>
+            </table>
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
